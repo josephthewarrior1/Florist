@@ -5,19 +5,17 @@ import Logo from './Logo';
 
 const Footer: React.FC = () => {
   const socialLinks = [
-    // { icon: Facebook, href: "#", label: "Facebook" },
-    { icon: Instagram, href: "https://www.instagram.com/movewithrangka/", label: "Instagram" },
-    // { icon: Twitter, href: "#", label: "Twitter" },
-    // { icon: Youtube, href: "#", label: "YouTube" }
+    { icon: Facebook, href: "#", label: "Facebook" },
+    { icon: Instagram, href: "#", label: "Instagram" },
+    { icon: Twitter, href: "#", label: "Twitter" },
+    { icon: Youtube, href: "#", label: "YouTube" }
   ];
 
   const footerLinks = {
-    Services: ["On Store Physio", "At Home Physio", "Pilates", "Wellness Programs"],
-    Company: ["About Us", "Our Team", "Contact"]
-    // Company: ["About Us", "Our Team", "Careers", "Contact"]
-    // Resources: ["Blog", "FAQs", "Testimonials", "Health Tips"],
-    // Legal: ["Privacy Policy", "Terms of Service", "Cookie Policy", "Disclaimer"]
+    Programs: ["Bimbingan Belajar", "Pengembangan Karakter", "Kelas Iman & Rohani", "Kegiatan Sosial"],
+    About: ["Tentang Kami", "Tim Pengajar", "Kontak"]
   };
+  
 
   return (
     <footer className="bg-gray-900 text-white">
@@ -28,15 +26,15 @@ const Footer: React.FC = () => {
             {/* <Logo variant="light" className="mb-4" /> */}
             <div className="flex items-center">
             <img 
-              src="/logo/logo_rangka_4.png" 
+              src="/logo/logo_study_center1.png" 
               alt="Rangka Logo" 
               className="h-8 w-auto mb-4"
             />
           </div>
-            <p className="text-gray-400 mb-6 leading-relaxed">
-              Helping you move freely, stay flexible, and feel great. 
-              No more ouch, just pure wellness.
-            </p>
+          <p className="text-gray-400 mb-6 leading-relaxed">
+            Mendampingi generasi muda bertumbuh dalam pendidikan, karakter, dan iman — karena setiap anak layak punya masa depan yang terang.
+          </p>
+
             <div className="flex space-x-4">
               {socialLinks.map((social) => (
                 <a

@@ -20,7 +20,7 @@ const Header: React.FC = () => {
           {/* <Logo /> */}
           <div className="flex items-center">
             <img 
-              src="/logo/logo_rangka_1.png" 
+              src="/logo/logo_study_center1.png" 
               alt="Rangka Logo" 
               className="h-8 w-auto"
             />
@@ -39,7 +39,7 @@ const Header: React.FC = () => {
             ))}
             <a href='#contact'>
             <Button className="gradient-teal text-white hover:opacity-90 transition-opacity">
-              Book Now
+              Daftar Sc
             </Button>
             </a>
           </nav>
